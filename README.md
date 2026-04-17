@@ -5,9 +5,9 @@ I am passionate about the work I do, but I am even more dedicated to cultivating
 
 Skills: Python / AWS / GCP / Docker / SQL / Git / DevOps
 
-- 🔭 I’m currently working at [Xal Digital](https://www.xaldigital.com/)
+- 🔭 I’m currently working at [Tata Consultancy Services](https://www.tcs.com/)
 - 🌱 I’m currently learning Javascript
-- 📫 How to reach me: ijehu.silva@gmail.com
+- 📫 How to reach me: jehusilva.dev@gmail.com
 - 😄 Pronouns: He/ Him
 - ⚡ Fun fact: I love travel and dance. 
 
