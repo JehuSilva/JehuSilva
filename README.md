@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Jehu</h1>
-<h3 align="center">Software & Data Engineer · Python · Cloud (AWS & GCP)</h3>
+<h3 align="center">Software Engineer @ Kinetia · Python · Cloud (AWS & GCP)</h3>
 
 <p align="center">
   <a href="mailto:jehusilva.dev@gmail.com"><img src="https://img.shields.io/badge/Email-jehusilva.dev%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -11,27 +11,38 @@
 
 ### 🧑‍💻 About me
 
-Creative, engaged and goal-oriented software engineer with **5+ years** of industry experience building commercial applications. I specialize in **Python** and **data engineering**: I model, develop and deploy data pipelines and back-end services on **AWS** and **GCP**, from orchestration and APIs to dashboards and CI/CD.
+Creative, engaged and goal-oriented **software engineer** with **5+ years** of industry experience building commercial applications. I specialize in **Python**, back-end services and data engineering, and I design, build and deploy software on **AWS** and **GCP**, from APIs and pipelines to dashboards and CI/CD.
 
 I am passionate about the work I do, but I am even more dedicated to cultivating a positive and efficient team environment.
 
-### 🚀 What I bring
+### 💼 Software engineering experience
 
-- **Data engineering end to end**: pipeline orchestration with Apache Airflow, data modeling in SQL, and analytics dashboards with Apache Superset.
+- **Back end & APIs**: Python services, Django and GraphQL APIs with Hasura.
+- **Data engineering end to end**: pipeline orchestration with Apache Airflow, data modeling in SQL and analytics dashboards with Apache Superset.
 - **Cloud delivery**: designing and deploying applications on AWS and Google Cloud, containerized with Docker.
-- **APIs & back end**: Python services, Django and GraphQL APIs with Hasura.
 - **DevOps mindset**: Git-based workflows, automation and repeatable deployments.
 - **Team player**: I care as much about how a team works together as about the code it ships.
 
-### 🧭 Career journey
-
 | When | Where | Focus |
 | --- | --- | --- |
-| Now | [Tata Consultancy Services](https://www.tcs.com/) | Software engineering · Python · Cloud |
+| **Now** | **Kinetia** | Software engineering · Building products |
+| Previously | [Tata Consultancy Services](https://www.tcs.com/) | Software engineering · Python · Cloud |
 | Previously | [Xal Digital](https://www.xaldigital.com/) | Python · AWS / GCP · Data pipelines · DevOps |
 | Where it started | [Datyra](https://datyra.com/) | Data engineering · Airflow · Superset · Hasura · Django |
 
 Along the way I picked up Google Cloud, Django, Solidity, and now **JavaScript**: I keep learning.
+
+### 🏢 Kinetia
+
+I'm currently a software engineer at **Kinetia**, where I design, build and ship the company's products end to end.
+
+<!--
+### 📦 Products
+
+| Product | What it does | Stack |
+| --- | --- | --- |
+| [Product name](https://link) | One-line description | Python · AWS |
+-->
 
 ### 🛠️ Tech stack
 
