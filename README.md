@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Jehu</h1>
-<h3 align="center">Software Engineer · Python · Cloud (AWS & GCP)</h3>
+<h3 align="center">Software & Data Engineer · Python · Cloud (AWS & GCP)</h3>
 
 <p align="center">
   <a href="mailto:jehusilva.dev@gmail.com"><img src="https://img.shields.io/badge/Email-jehusilva.dev%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -11,28 +11,47 @@
 
 ### 🧑‍💻 About me
 
-Creative, engaged and goal-oriented software engineer with 2+ years of industry experience developing commercial applications. I specialize in **Python** and have professional experience working with **AWS** and **GCP**, modeling, developing and deploying applications.
+Creative, engaged and goal-oriented software engineer with **5+ years** of industry experience building commercial applications. I specialize in **Python** and **data engineering**: I model, develop and deploy data pipelines and back-end services on **AWS** and **GCP**, from orchestration and APIs to dashboards and CI/CD.
 
 I am passionate about the work I do, but I am even more dedicated to cultivating a positive and efficient team environment.
 
-- 🔭 I’m currently working at [Tata Consultancy Services](https://www.tcs.com/)
-- 🌱 I’m currently learning **JavaScript**
-- 📫 How to reach me: [jehusilva.dev@gmail.com](mailto:jehusilva.dev@gmail.com)
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I love travel and dance
+### 🚀 What I bring
+
+- **Data engineering end to end**: pipeline orchestration with Apache Airflow, data modeling in SQL, and analytics dashboards with Apache Superset.
+- **Cloud delivery**: designing and deploying applications on AWS and Google Cloud, containerized with Docker.
+- **APIs & back end**: Python services, Django and GraphQL APIs with Hasura.
+- **DevOps mindset**: Git-based workflows, automation and repeatable deployments.
+- **Team player**: I care as much about how a team works together as about the code it ships.
+
+### 🧭 Career journey
+
+| When | Where | Focus |
+| --- | --- | --- |
+| Now | [Tata Consultancy Services](https://www.tcs.com/) | Software engineering · Python · Cloud |
+| Previously | [Xal Digital](https://www.xaldigital.com/) | Python · AWS / GCP · Data pipelines · DevOps |
+| Where it started | [Datyra](https://datyra.com/) | Data engineering · Airflow · Superset · Hasura · Django |
+
+Along the way I picked up Google Cloud, Django, Solidity, and now **JavaScript**: I keep learning.
 
 ### 🛠️ Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/DevOps-0A0A0A?style=for-the-badge&logo=githubactions&logoColor=white" alt="DevOps" />
-  <img src="https://img.shields.io/badge/JavaScript_(learning)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/JavaScript_(learning)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**Data engineering & analytics**<br/>
+<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+<img src="https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white" alt="Apache Superset" />
+<img src="https://img.shields.io/badge/Hasura-1EB4D4?style=for-the-badge&logo=hasura&logoColor=white" alt="Hasura" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+
+**Cloud & DevOps**<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/CI%2FCD-0A0A0A?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
 
 ### 📊 GitHub stats
 
@@ -50,3 +69,7 @@ I am passionate about the work I do, but I am even more dedicated to cultivating
     <img src="https://streak-stats.demolab.com/?user=JehuSilva&hide_border=true&theme=transparent" alt="GitHub streak" />
   </a>
 </p>
+
+---
+
+<p align="center"><i>😄 He/Him · ⚡ Fun fact: I love travel and dance</i></p>
